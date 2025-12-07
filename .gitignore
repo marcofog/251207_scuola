@@ -1,0 +1,8 @@
+/.nojekyll
+/.quarto
+/about.qmd
+/contacts.qmd
+/courses.qmd
+/index.qmd
+/styles.css
+/_quarto.yml

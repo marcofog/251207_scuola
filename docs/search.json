@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Colma il divario tra chi sei e chi puoi essere.",
+    "section": "",
+    "text": "[Nome Inventato]: Istituto di Counseling Olistico e Psicosociale è la tua scuola per la formazione professionale nel counseling.\n\n\nCrediamo fermamente nel potere trasformativo dell’ascolto attivo e dell’autoconsapevolezza. Il nostro percorso formativo è stato ideato per creare counselor etici, competenti e capaci di integrare i modelli teorici classici con le tecniche innovative centrate sulla persona.\n\n“Il Counseling non aggiunge anni alla tua vita, ma vita ai tuoi anni.”\n\n\n\n\n\nCorpo Docente Eccellente: 4 Psicologi professionisti con decenni di esperienza.\nApproccio Integrato: Unisce rigore scientifico e visione olistica.\nPratica Supervisionata: Tanta esperienza pratica per prepararti al meglio al mondo del lavoro.\n\n\n\n\n\n\n\n➡️ Inizia il Tuo Viaggio Oggi!\n\n\n\nConsulta subito il nostro Catalogo Corsi e scopri il programma più adatto alla tua crescita professionale.\nEsplora i Nostri Corsi"
+  },
+  {
+    "objectID": "index.html#la-nostra-missione",
+    "href": "index.html#la-nostra-missione",
+    "title": "Colma il divario tra chi sei e chi puoi essere.",
+    "section": "",
+    "text": "Crediamo fermamente nel potere trasformativo dell’ascolto attivo e dell’autoconsapevolezza. Il nostro percorso formativo è stato ideato per creare counselor etici, competenti e capaci di integrare i modelli teorici classici con le tecniche innovative centrate sulla persona.\n\n“Il Counseling non aggiunge anni alla tua vita, ma vita ai tuoi anni.”"
+  },
+  {
+    "objectID": "index.html#perché-sceglierci",
+    "href": "index.html#perché-sceglierci",
+    "title": "Colma il divario tra chi sei e chi puoi essere.",
+    "section": "",
+    "text": "Corpo Docente Eccellente: 4 Psicologi professionisti con decenni di esperienza.\nApproccio Integrato: Unisce rigore scientifico e visione olistica.\nPratica Supervisionata: Tanta esperienza pratica per prepararti al meglio al mondo del lavoro.\n\n\n\n\n\n\n\n➡️ Inizia il Tuo Viaggio Oggi!\n\n\n\nConsulta subito il nostro Catalogo Corsi e scopri il programma più adatto alla tua crescita professionale.\nEsplora i Nostri Corsi"
+  },
+  {
+    "objectID": "contacts.html",
+    "href": "contacts.html",
+    "title": "Contatti e Iscrizioni",
+    "section": "",
+    "text": "Siamo a disposizione per rispondere a tutte le tue domande sui programmi, le iscrizioni e le opportunità di carriera.\n[Image of a professional desk with a phone, notebook, and pen]\n\n\n\nIstituto: [Nome Inventato]: Istituto di Counseling Olistico\nIndirizzo: Via della Trasformazione, 10 - 10100 Torino (Esempio)\nTelefono: +39 011 555 1234 (Orario: Lun-Ven, 9:00 - 17:00)\nEmail Iscrizioni: segreteria@[nomescuola].it\nEmail Info: info@[nomescuola].it\n\n\n\n\n\nLa trasparenza è fondamentale nel nostro rapporto con gli studenti.\n\n\nIl Contratto di Iscrizione dettaglia i termini di pagamento, le politiche di recesso e le garanzie sul programma formativo.\n\n\n\n\n\n\nImportant\n\n\n\nÈ possibile scaricare una copia del fac-simile di contratto e del Regolamento Didattico in formato PDF per una visione completa e dettagliata.\nScarica il Contratto (PDF)\n\n\n\n\n\n\nInformativa sulla Privacy: Link al file della Privacy Policy\nTermini e Condizioni d’Uso del Sito: Link ai Termini e Condizioni\n\n\n\n\n\n\nNota: Quarto/Positron non gestiscono direttamente l’invio di email. Questo modulo richiederebbe l’integrazione di un servizio esterno (come Formspree o un backend script) per funzionare.\nUn form di esempio da integrare:\n```html\n\n\n    &lt;label for=\"nome\" class=\"form-label\"&gt;Nome e Cognome:&lt;/label&gt;\n    &lt;input type=\"text\" class=\"form-control\" id=\"nome\" name=\"nome\" required&gt;\n&lt;/div&gt;\n&lt;div class=\"mb-3\"&gt;\n    &lt;label for=\"email\" class=\"form-label\"&gt;Indirizzo Email:&lt;/label&gt;\n    &lt;input type=\"email\" class=\"form-control\" id=\"email\" name=\"_replyto\" required&gt;\n&lt;/div&gt;\n&lt;div class=\"mb-3\"&gt;\n    &lt;label for=\"messaggio\" class=\"form-label\"&gt;Il tuo Messaggio/Domanda:&lt;/label&gt;\n    &lt;textarea class=\"form-control\" id=\"messaggio\" name=\"messaggio\" rows=\"4\" required&gt;&lt;/textarea&gt;\n&lt;/div&gt;\n&lt;button type=\"submit\" class=\"btn btn-success\"&gt;Invia Richiesta&lt;/button&gt;"
+  },
+  {
+    "objectID": "contacts.html#i-nostri-dati",
+    "href": "contacts.html#i-nostri-dati",
+    "title": "Contatti e Iscrizioni",
+    "section": "",
+    "text": "Istituto: [Nome Inventato]: Istituto di Counseling Olistico\nIndirizzo: Via della Trasformazione, 10 - 10100 Torino (Esempio)\nTelefono: +39 011 555 1234 (Orario: Lun-Ven, 9:00 - 17:00)\nEmail Iscrizioni: segreteria@[nomescuola].it\nEmail Info: info@[nomescuola].it"
+  },
+  {
+    "objectID": "contacts.html#informazioni-contratuali-e-legali",
+    "href": "contacts.html#informazioni-contratuali-e-legali",
+    "title": "Contatti e Iscrizioni",
+    "section": "",
+    "text": "La trasparenza è fondamentale nel nostro rapporto con gli studenti.\n\n\nIl Contratto di Iscrizione dettaglia i termini di pagamento, le politiche di recesso e le garanzie sul programma formativo.\n\n\n\n\n\n\nImportant\n\n\n\nÈ possibile scaricare una copia del fac-simile di contratto e del Regolamento Didattico in formato PDF per una visione completa e dettagliata.\nScarica il Contratto (PDF)\n\n\n\n\n\n\nInformativa sulla Privacy: Link al file della Privacy Policy\nTermini e Condizioni d’Uso del Sito: Link ai Termini e Condizioni"
+  },
+  {
+    "objectID": "contacts.html#modulo-richiesta-informazioni",
+    "href": "contacts.html#modulo-richiesta-informazioni",
+    "title": "Contatti e Iscrizioni",
+    "section": "",
+    "text": "Nota: Quarto/Positron non gestiscono direttamente l’invio di email. Questo modulo richiederebbe l’integrazione di un servizio esterno (come Formspree o un backend script) per funzionare.\nUn form di esempio da integrare:\n```html\n\n\n    &lt;label for=\"nome\" class=\"form-label\"&gt;Nome e Cognome:&lt;/label&gt;\n    &lt;input type=\"text\" class=\"form-control\" id=\"nome\" name=\"nome\" required&gt;\n&lt;/div&gt;\n&lt;div class=\"mb-3\"&gt;\n    &lt;label for=\"email\" class=\"form-label\"&gt;Indirizzo Email:&lt;/label&gt;\n    &lt;input type=\"email\" class=\"form-control\" id=\"email\" name=\"_replyto\" required&gt;\n&lt;/div&gt;\n&lt;div class=\"mb-3\"&gt;\n    &lt;label for=\"messaggio\" class=\"form-label\"&gt;Il tuo Messaggio/Domanda:&lt;/label&gt;\n    &lt;textarea class=\"form-control\" id=\"messaggio\" name=\"messaggio\" rows=\"4\" required&gt;&lt;/textarea&gt;\n&lt;/div&gt;\n&lt;button type=\"submit\" class=\"btn btn-success\"&gt;Invia Richiesta&lt;/button&gt;"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "La Nostra Filosofia e il Team",
+    "section": "",
+    "text": "Siamo dedicati alla formazione di counselor professionisti etici e competenti. La nostra metodologia si basa sulla “Teoria della Tripla Integrazione”: Teoria Solida, Etica Professionale e Pratica Emotiva.\n\n\n\nIl cuore dell’Istituto è costituito dai nostri docenti, tutti psicologi qualificati e professionisti attivi.\n\n\n\nRuolo Principale: Direttore Didattico, Psicologa Clinica\nSpecializzazione: Counseling Rogersiano e Terapia Breve Strategica\nProfilo: Con 20 anni di esperienza, la Dott.ssa Moretti guida la nostra filosofia didattica. È una figura di riferimento nell’ambito della psicologia umanistica ed è autrice di “L’Arte dell’Ascolto Profondo.”\n\n\n\n\n[Image of a professional portrait of an adult male psychologist with glasses]\n\nRuolo Principale: Docente di Psicoanalisi e Sviluppo\nSpecializzazione: Psicologo dello Sviluppo, specializzato in Età Adulta\nProfilo: Esperto nell’integrazione tra la teoria psicodinamica e le pratiche di mindfulness. Il suo lavoro si concentra sul superamento dei blocchi evolutivi e sull’individuazione del sé adulto.\n\n\n\n\n\nRuolo Principale: Docente di Tecniche e Laboratori\nSpecializzazione: Psicologa del Lavoro e della Comunicazione\nProfilo: Eccellenza nelle tecniche di comunicazione non verbale e gestione dei conflitti. È responsabile della conduzione dei nostri laboratori pratici di simulazione e dei role-playing.\n\n\n\n\n\nRuolo Principale: Docente di Etica e Counseling Olistico\nSpecializzazione: Psicologo Transpersonale e Culturale\nProfilo: Adotta un approccio orientato al benessere integrato mente-corpo. Insegna l’etica professionale rigorosa e la sensibilità interculturale, essenziale nel counseling moderno."
+  },
+  {
+    "objectID": "about.html#il-nostro-team-docente-psicologi",
+    "href": "about.html#il-nostro-team-docente-psicologi",
+    "title": "La Nostra Filosofia e il Team",
+    "section": "",
+    "text": "Il cuore dell’Istituto è costituito dai nostri docenti, tutti psicologi qualificati e professionisti attivi.\n\n\n\nRuolo Principale: Direttore Didattico, Psicologa Clinica\nSpecializzazione: Counseling Rogersiano e Terapia Breve Strategica\nProfilo: Con 20 anni di esperienza, la Dott.ssa Moretti guida la nostra filosofia didattica. È una figura di riferimento nell’ambito della psicologia umanistica ed è autrice di “L’Arte dell’Ascolto Profondo.”\n\n\n\n\n[Image of a professional portrait of an adult male psychologist with glasses]\n\nRuolo Principale: Docente di Psicoanalisi e Sviluppo\nSpecializzazione: Psicologo dello Sviluppo, specializzato in Età Adulta\nProfilo: Esperto nell’integrazione tra la teoria psicodinamica e le pratiche di mindfulness. Il suo lavoro si concentra sul superamento dei blocchi evolutivi e sull’individuazione del sé adulto.\n\n\n\n\n\nRuolo Principale: Docente di Tecniche e Laboratori\nSpecializzazione: Psicologa del Lavoro e della Comunicazione\nProfilo: Eccellenza nelle tecniche di comunicazione non verbale e gestione dei conflitti. È responsabile della conduzione dei nostri laboratori pratici di simulazione e dei role-playing.\n\n\n\n\n\nRuolo Principale: Docente di Etica e Counseling Olistico\nSpecializzazione: Psicologo Transpersonale e Culturale\nProfilo: Adotta un approccio orientato al benessere integrato mente-corpo. Insegna l’etica professionale rigorosa e la sensibilità interculturale, essenziale nel counseling moderno."
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Il Nostro Catalogo di Corsi",
+    "section": "",
+    "text": "Offriamo un percorso strutturato che ti accompagna dalla base fino alla specializzazione, garantendo una preparazione completa e riconosciuta.\n\n\n\n\n\n\n\n\nTip\n\n\n\nDurata: 1 Anno (200 ore)\n\n\n\nDescrizione: Introduzione alle principali teorie del counseling (Umanistico, Cognitivo-Comportamentale, Psicodinamico), etica professionale e sviluppo delle abilità fondamentali di ascolto attivo e empatia.\nModuli Chiave: Storia e Principi del Counseling, Etica e Deontologia, Elementi di Psicologia Generale.\nA Chi è Rivolto: Chiunque voglia iniziare il percorso di counseling o acquisire abilità relazionali di alto livello.\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nDurata: 2 Anni (400 ore)\n\n\n\nDescrizione: Approfondimento di tecniche specifiche (CBT, Gestalt, Analisi Transazionale), gestione di dinamiche complesse e pratica supervisionata intensiva. Focus sui contesti sociali (famiglia, scuola, azienda).\nModuli Chiave: Counseling Familiare, Tecniche di Intervento Breve, Gestione del Conflitto, Supervisione Clinica.\nA Chi è Rivolto: Counselor base o professionisti in discipline affini che cercano la qualifica professionale completa.\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nDurata: 1 Anno (150 ore)\n\n\n\nDescrizione: Corso di alta specializzazione che integra pratiche di mindfulness, tecniche corporee e approcci transpersonali. Prepara il counselor a lavorare con la persona nella sua interezza (mente, corpo, spirito).\nModuli Chiave: Psicologia Transpersonale, Tecniche di Rilassamento e Visualizzazione Guidata, Counseling Interculturale.\nA Chi è Rivolto: Counselor professionisti che desiderano ampliare il proprio toolkit e operare con un approccio integrato."
+  },
+  {
+    "objectID": "courses.html#corso-base-fondamenti-del-counseling",
+    "href": "courses.html#corso-base-fondamenti-del-counseling",
+    "title": "Il Nostro Catalogo di Corsi",
+    "section": "",
+    "text": "Tip\n\n\n\nDurata: 1 Anno (200 ore)\n\n\n\nDescrizione: Introduzione alle principali teorie del counseling (Umanistico, Cognitivo-Comportamentale, Psicodinamico), etica professionale e sviluppo delle abilità fondamentali di ascolto attivo e empatia.\nModuli Chiave: Storia e Principi del Counseling, Etica e Deontologia, Elementi di Psicologia Generale.\nA Chi è Rivolto: Chiunque voglia iniziare il percorso di counseling o acquisire abilità relazionali di alto livello."
+  },
+  {
+    "objectID": "courses.html#corso-avanzato-counseling-psicosociale",
+    "href": "courses.html#corso-avanzato-counseling-psicosociale",
+    "title": "Il Nostro Catalogo di Corsi",
+    "section": "",
+    "text": "Tip\n\n\n\nDurata: 2 Anni (400 ore)\n\n\n\nDescrizione: Approfondimento di tecniche specifiche (CBT, Gestalt, Analisi Transazionale), gestione di dinamiche complesse e pratica supervisionata intensiva. Focus sui contesti sociali (famiglia, scuola, azienda).\nModuli Chiave: Counseling Familiare, Tecniche di Intervento Breve, Gestione del Conflitto, Supervisione Clinica.\nA Chi è Rivolto: Counselor base o professionisti in discipline affini che cercano la qualifica professionale completa."
+  },
+  {
+    "objectID": "courses.html#master-specializzazione-olistica",
+    "href": "courses.html#master-specializzazione-olistica",
+    "title": "Il Nostro Catalogo di Corsi",
+    "section": "",
+    "text": "Tip\n\n\n\nDurata: 1 Anno (150 ore)\n\n\n\nDescrizione: Corso di alta specializzazione che integra pratiche di mindfulness, tecniche corporee e approcci transpersonali. Prepara il counselor a lavorare con la persona nella sua interezza (mente, corpo, spirito).\nModuli Chiave: Psicologia Transpersonale, Tecniche di Rilassamento e Visualizzazione Guidata, Counseling Interculturale.\nA Chi è Rivolto: Counselor professionisti che desiderano ampliare il proprio toolkit e operare con un approccio integrato."
+  }
+]
